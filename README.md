@@ -24,8 +24,8 @@
 
 ### 📊 GitHub Stats
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=ELcasanova00&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELcasanova00&layout=compact&langs_count=8&theme=tokyonight"/>
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ELcasanova00&theme=tokyonight" />
+  <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ELcasanova00&theme=tokyonight" />
 </div>
 
 <br/>
@@ -34,3 +34,4 @@
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ELcasanova00&theme=tokyonight&hide_border=false" />
 </div>
+
