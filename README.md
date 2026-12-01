@@ -1,9 +1,8 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Abdullah%20Syamil%20Rasyid&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Information%20Systems%20%7C%20Web%2C%20ML%20%26%202D%20Game%20Dev&descAlignY=58&descSize=16" width="100%" />
-</div>
+<h1 align="center">Hi 👋, I'm Abdullah Syamil Rasyid</h1>
+<h3 align="center">Information Systems Student & Academic Mentor @ Telkom University</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Hi!+I'm+Abdullah+Syamil+Rasyid+%F0%9F%91%8B;Information+Systems+%40+Telkom+University;Full-Stack+Web+%26+Computer+Vision+Enthusiast;2D+Pixel-Art+Game+Developer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-Stack+Web+%26+Computer+Vision+Enthusiast;Laravel+%7C+Python+%7C+TensorFlow+%7C+Unity;2D+Pixel-Art+Game+Developer" alt="Typing SVG" />
 </p>
 
 <br/>
